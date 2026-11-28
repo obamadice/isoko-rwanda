@@ -1,0 +1,96 @@
+    *{
+        box-sizing: border-box;
+    }
+    body{
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f7f5;
+        color:#222 ;
+
+    }
+    header{
+        background: #163a35;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+    header h1{
+        margin: 0;
+
+    }
+    nav{
+        background: #24564d;
+        padding: 15px;
+        text-align: center;
+    }
+    nav a{
+        color: white;
+        text-decoration: none;
+        margin: 10px;
+    }
+    .hero{
+        background: #d6f36a;
+        padding: 35px 20px;
+        text-align: center;
+    }
+    .hero h2{
+        color: #163a35;
+    }
+    .search{
+        max-width: 500px;
+        margin: auto;
+    }
+    input,select{
+        width: 100%;
+        padding: 12px;
+        margin: 8px 0;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+    }
+    botton{
+        background: #163a35;
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+    .listing{
+        padding: 25px;
+
+    }
+    .products{
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+        gap: 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    .card{
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px #0002;
+        transition: transform 0.3s;
+    }
+    .card:hover{
+        transform: translateY(-5px);
+    }
+    .card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+    .info{
+        padding: 20px;
+    }
+    .price{
+        color: #16803c;
+        font-weight: bold;
+    }
+    footer{
+        background: #163a35;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ioko Rwanda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>ISOKO RWANDA</h1>
+        <P>Gura kandi ugurishe byoroshye</P>
+    </header>
+
+    <nav>
+        <a href="#home">Ahabanza</a>
+        <a href="#ibicuruzwa">Ibicuruzwa</a>
+        <a href="#contact">Twandikire</a>
+    </nav>
+    <section class="hero" id="home">
+        <h2>Shaka ibyo ushaka kugura</h2>
+        <p>Ibibanza,amazu n'ibindi bintu bitandukanye</p>
+        <div class="search">
+            <input type="text"
+                    id="search"
+                    placeholder="Andika icyo ushaka...">
+
+
+                    <select  id="category">
+                        <option value="all">Ibicuruzwa byose</option>
+                        <option value="inzu">Amazu</option>
+                        <option value="ikibanza">Ibibanza</option>
+                    </select>
+                    <button onclick="searchProduct()"> Find</button>
+        </div>
+    </section>
+
+    <section class="listings" id="Ibicuruzwa">
+        <h2>Ibiri kugurishwa</h2>
+        
+
+        <div class="Product" id="Product">
+            <div class="card" data-category="inzu">
+                <img src="https://share.google/jUc29ZQqM5Xxn1RKh" 
+                 alt="Inzu iri kugurishwa">
+                 <div class="info">
+                    <h3>Inzu nziza</h3>
+                    <p>KIGALI,RWANDA</p>
+                    <P class="price"> 45,000,000 RWF</P>
+                    <P>Inzu nziza yo guturamo.</P>
+                    <button onclick="contactSeller('Inzu nziza')"> 
+                        call
+                    </button>
+            </div>
+        </div>
+
+        <div class="card" data-category="ikibanza">
+            <img src="http://image.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=600&q=80" 
+            alt="Ikibanza cyo kubamo" >
+
+            <div class="info">
+                <h3>Ikibanza cyo kubamo</h3>
+                <p>Rwamagana,Rwanda</p>
+                <p class="price"> 8,000,000 RWF</p>
+                <P>Ikibanza cyo kubakamo inzu.</P>
+                <button onclick="contactSeller('ikibanza')">
+                    call
+                </button>
+            </div>
+        </div>
+    </section>
+    <footer id="contact">
+        <p>Isoko Rwanda - Gura kandi ugurishe</p>
+        <p>Telefone:0788959362</p>
+    </footer>
+
+</body>
+<script src="dot.js"></script>
+</html>
